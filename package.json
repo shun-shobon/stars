@@ -39,7 +39,7 @@
 		"@webgpu/types": "0.1.74",
 		"knip": "6.50.0",
 		"oxfmt": "0.80.0",
-		"oxlint": "1.95.0",
+		"oxlint": "1.96.0",
 		"oxlint-tsgolint": "7.0.2009",
 		"tailwindcss": "4.3.5",
 		"typescript": "7.0.2",
