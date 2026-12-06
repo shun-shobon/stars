@@ -5,7 +5,7 @@ runs:
   using: composite
   steps:
     - name: Setup | mise
-      uses: jdx/mise-action@v5.3.0
+      uses: jdx/mise-action@v5.5.0
 
     - name: Setup | Resolve pnpm store
       id: pnpm-store
