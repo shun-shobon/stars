@@ -45,7 +45,7 @@
 		"typescript": "7.1.2",
 		"vite": "8.4.5",
 		"vitest": "5.1.2",
-		"wrangler": "4.166.0"
+		"wrangler": "4.177.0"
 	},
 	"packageManager": "pnpm@12.30.1"
 }
