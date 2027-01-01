@@ -37,7 +37,7 @@
 		"@types/react-dom": "19.3.0",
 		"@vitejs/plugin-react": "6.4.0",
 		"@webgpu/types": "0.1.74",
-		"knip": "6.57.0",
+		"knip": "6.59.0",
 		"oxfmt": "0.84.0",
 		"oxlint": "1.99.0",
 		"oxlint-tsgolint": "7.1.2000",
